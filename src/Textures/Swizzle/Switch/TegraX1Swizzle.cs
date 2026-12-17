@@ -129,7 +129,7 @@ namespace Toolbox.Core.Switch
 
                         uint size = TegraX1Swizzle.DIV_ROUND_UP(width, blkWidth) * TegraX1Swizzle.DIV_ROUND_UP(height, blkHeight) * bpp;
 
-                        Console.WriteLine($"size " + size);
+                        Console.WriteLine($"Loading image with size " + size);
 
                         if (TegraX1Swizzle.pow2_round_up(TegraX1Swizzle.DIV_ROUND_UP(height, blkWidth)) < linesPerBlockHeight)
                             blockHeightShift += 1;
